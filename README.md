@@ -2,7 +2,6 @@
 
 A TinyML dot-product accelerator in Verilog, integrated with an ARM processor through a custom Wishbone bus and a two-phase clock management unit. The design runs end to end in simulation, synthesizes in a 45 nm standard-cell library and goes through placement and routing in Cadence Innovus.
 
-Built for Lab 3 of VLSI I at UT Austin.
 
 ## Overview
 
